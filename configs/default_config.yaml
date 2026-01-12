@@ -1,0 +1,20 @@
+experiment_name: "Baseline_CE_Loss" # 修改实验名称以便区分
+save_dir: "./results"
+seed: 42
+
+data:
+  root_dir: "Dataset/"
+  num_classes: 7
+  input_channels: 12
+  batch_size: 32
+  num_workers: 4
+
+model:
+  name: "SpatioTemporalDecomposedNet"
+  dropout: 0.5
+
+train:
+  num_epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+
